@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atharv Bende | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0b0b0f;
+color:white;
+}
+
+body::before{
+content:"";
+position:fixed;
+width:350px;
+height:350px;
+background:#4f46e5;
+filter:blur(170px);
+top:-120px;
+left:-100px;
+opacity:.4;
+z-index:-1;
+}
+
+body::after{
+content:"";
+position:fixed;
+width:350px;
+height:350px;
+background:#2563eb;
+filter:blur(170px);
+right:-100px;
+bottom:-120px;
+opacity:.4;
+z-index:-1;
+}
+
+.container{
+width:90%;
+max-width:950px;
+margin:auto;
+padding:40px 0;
+}
+
+.hero{
+text-align:center;
+padding:80px 30px;
+border:1px solid rgba(255,255,255,.12);
+border-radius:25px;
+background:rgba(255,255,255,.04);
+backdrop-filter:blur(15px);
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero h1 span{
+color:#7c83ff;
+}
+
+.hero h2{
+font-size:20px;
+font-weight:400;
+color:#b8b8b8;
+margin-bottom:25px;
+}
+
+.hero p{
+line-height:1.8;
+max-width:700px;
+margin:auto;
+color:#d4d4d4;
+}
+
+.button{
+display:inline-block;
+margin-top:30px;
+padding:14px 30px;
+background:#4f46e5;
+border-radius:50px;
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+.button:hover{
+background:#2563eb;
+transform:translateY(-4px);
+}
+
+section{
+margin-top:35px;
+padding:30px;
+background:rgba(255,255,255,.04);
+border:1px solid rgba(255,255,255,.08);
+border-radius:22px;
+}
+
+h3{
+margin-bottom:20px;
+font-size:28px;
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+}
+
+.skill{
+padding:10px 18px;
+background:#17171f;
+border-radius:30px;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.project{
+padding:18px;
+background:#17171f;
+border-radius:15px;
+margin-top:15px;
+}
+
+.contact p{
+margin:12px 0;
+font-size:17px;
+}
+
+footer{
+text-align:center;
+padding:35px;
+color:#999;
+}
+
+@media(max-width:700px){
+
+.hero h1{
+font-size:34px;
+}
+
+.hero{
+padding:50px 20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="hero">
+
+<h1>Hi, I'm <span>Atharv Bende</span></h1>
+
+<h2>AI Trainer • Web Developer • AI Enthusiast</h2>
+
+<p>
+I'm an enthusiastic student from India who enjoys learning web development,
+Artificial Intelligence, and new technologies.
+I'm passionate about creating useful projects and continuously improving my skills.
+</p>
+
+<a href="#contact" class="button">Contact Me</a>
+
+</div>
+
+<section>
+
+<h3>About Me</h3>
+
+<p style="line-height:1.9;">
+Currently studying Higher Secondary Education and learning programming,
+web development, and AI. I enjoy solving problems,
+building websites, and working on creative technology projects.
+</p>
+
+</section>
+
+<section>
+
+<h3>Skills</h3>
+
+<div class="skills">
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Python</div>
+<div class="skill">MS Excel</div>
+<div class="skill">MS Word</div>
+<div class="skill">AI Trainer</div>
+<div class="skill">Communication</div>
+<div class="skill">Problem Solving</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h3>Projects</h3>
+
+<div class="project">
+<b>Personal Portfolio Website</b>
+<p>A responsive portfolio created using HTML and CSS.</p>
+</div>
+
+<div class="project">
+<b>Frontend Practice Projects</b>
+<p>Mini HTML, CSS and JavaScript practice websites.</p>
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h3>Contact</h3>
+
+<p>📧 atharvbende39@gmail.com</p>
+
+<p>📱 +91 74995 34875</p>
+
+<p>📍 Hinganghat, Maharashtra, India</p>
+
+</section>
+
+<footer>
+
+© 2026 Atharv Bende | Built with HTML & CSS
+
+</footer>
+
+</div>
+
+</body>
+</html>
